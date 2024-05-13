@@ -2,7 +2,7 @@
 https://matanmaron.itch.io/elemental-td
 
 # **Elemental Tower Defense**
-![image](https://github.com/matanmaron/Elemental-Tower-Defense/blob/master/Assets/elementaltowerdefense.png)
+[![image](https://github.com/matanmaron/Elemental-Tower-Defense/blob/master/Assets/elementaltowerdefense.jpg)](https://youtu.be/qpzSGP6ukDY)
 
 Elemental Tower Defense represents Matan Maron's foray into game development during their schooling. This Unity 3D game marks their initial exploration into utilizing NavMesh and visual effects. Inspired by the Warcraft 3 mod ElementalTD, it features four elemental themes and five waves of enemy assaults.
 
